@@ -1,7 +1,7 @@
 Chinese Mandarim Stuff
 
-# Youtube;<br>
-## Channels<br>
+### Youtube;<br>
+### Channels<br>
 ### With Soft Subtitles<br>
 <a href="https://www.youtube.com/channel/UC9v3JGut2Z1PxrXEpGzgEAA">TesTV - Technology </a> <br>
 <a href="https://www.youtube.com/channel/UCSgGqt-30oXBq0-n0K-t4Nw">Yuan's Multiverse科技袁人 - Teaching/technica  </a><br>
@@ -14,5 +14,5 @@ Chinese Mandarim Stuff
 ### Withou Soft Subtitles<br>
 <a href="url">link text</a><br>
 
-# DongHua:<br>
+### DongHua:<br>
 <a href="https://www.youtube.com/playlist?list=PLuB8Z71A1exUXIvEaDHJVFtWjVHrXIhYq">I Am JIANGXIAOBAI</a><br>
