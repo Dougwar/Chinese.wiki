@@ -8,10 +8,15 @@ Channels with Soft Subtitles<br>
 <a href="https://www.youtube.com/channel/UCCKlp1JI9Yg3-cUjKPdD3mw">小高姐的 Magic Ingredients - Cooking</a><br>
 <a href="https://www.youtube.com/channel/UCLROLAN8kmU7tGQDs6KH-bQ">妈咪说MommyTalk - Teaching/techinical</a><br>
 <a href="https://www.youtube.com/c/Weetok/videos">Lindsay说  - Economics</a><br>
+<a href="https://www.youtube.com/channel/UC0SJCeL0QG4BH_KQALjQE-Q">新闻爆爆看 - News</a><br>
+<a href="https://www.youtube.com/channel/UC9Q8KmHEHhDl_2LSiQNGLaQ">大劉說說 - News</a><br>
+<a href="https://www.youtube.com/channel/UCFhJ8ZFg9W4kLwFTBBNIjOw">NaNa说美股 - News</a><br>
 <a href="url">link text</a><br>
 
+
+
 Channels without Soft Subtitles<br>
-<a href="url">link text</a><br>
+<a href="https://www.youtube.com/channel/UC07y88-iGlQw-1D-hO8V2cQ">82电玩大叔 - Game</a><br>
 
 ### DongHua:<br>
 <a href="https://www.youtube.com/playlist?list=PLuB8Z71A1exUXIvEaDHJVFtWjVHrXIhYq">I Am JIANGXIAOBAI</a><br>
