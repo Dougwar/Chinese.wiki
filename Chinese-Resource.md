@@ -14,6 +14,7 @@ Channels with Soft Subtitles<br>
 <a href="https://www.youtube.com/channel/UCCKlp1JI9Yg3-cUjKPdD3mw">小高姐的 Magic Ingredients - Cooking</a><br>
 <a href="url">link text</a><br>
 
+https://zbschools.sg/
 
 
 
@@ -22,3 +23,6 @@ Channels without Soft Subtitles<br>
 
 ### DongHua:<br>
 <a href="https://www.youtube.com/playlist?list=PLuB8Z71A1exUXIvEaDHJVFtWjVHrXIhYq">I Am JIANGXIAOBAI</a><br>
+
+### Reading
+<a href="https://zbschools.sg/">Zbschools - Easy News</a><br>
