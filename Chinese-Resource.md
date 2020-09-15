@@ -14,7 +14,7 @@ Channels with Soft Subtitles<br>
 <a href="https://www.youtube.com/channel/UCCKlp1JI9Yg3-cUjKPdD3mw">小高姐的 Magic Ingredients - Cooking</a><br>
 <a href="url">link text</a><br>
 
-https://zbschools.sg/
+
 
 
 
@@ -26,3 +26,9 @@ Channels without Soft Subtitles<br>
 
 ### Reading
 <a href="https://zbschools.sg/">Zbschools - Easy News</a><br>
+
+### Books
+<a href="https://www.xstt5.com//">Xstt5</a><br>
+
+### Manhua
+<a href="https://www.manhuagui.com//">Manhuagui</a><br>
